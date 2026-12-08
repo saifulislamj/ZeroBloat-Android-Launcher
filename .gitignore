@@ -1,0 +1,10 @@
+# Build artifacts
+build/
+
+# Signing keys (NEVER commit private keys)
+*.jks
+*.keystore
+
+# Compiled APKs (publish these under GitHub Releases instead)
+*.apk
+*.idsig
