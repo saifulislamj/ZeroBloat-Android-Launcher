@@ -1,6 +1,6 @@
-# SAIF Fast Launcher
+# ZeroBloat Android Launcher
 
-An ultra-lightweight (**~77 KB APK**, **~10–18 MB RAM**), dark-mode Android Home Screen launcher designed specifically for low-RAM / Android Go phones (such as 2 GB RAM devices).
+An ultra-lightweight (**~77 KB APK**, **~10–18 MB RAM**), dark-mode Android Home Screen launcher by **SAIF**, designed specifically for low-RAM / Android Go phones (such as 2 GB RAM devices).
 
 Built with **100% pure Android SDK Java** — zero third-party libraries, zero ads, and zero background services.
 
